@@ -89,6 +89,7 @@ const App = () => {
       <SafeAreaView style={{ flex: 1, backgroundColor: '#667eea' }}>
         <PaperProvider>
           <Provider store={store}>
+            
             <AppContent />
           </Provider>
         </PaperProvider>
