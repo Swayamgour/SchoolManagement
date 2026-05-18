@@ -1,20 +1,20 @@
 buildscript {
     ext {
-        buildToolsVersion = "36.0.0"
+        // buildToolsVersion = buildToolsVersion rootProject.ext.buildToolsVersion  // 👈 stable use karo
         minSdkVersion = 24
-        compileSdkVersion = 36
+        compileSdkVersion = 36         // 👈 36 avoid karo
         targetSdkVersion = 36
         ndkVersion = "27.1.12297006"
-        kotlinVersion = "2.1.20"
+        kotlinVersion = "2.1.0"       // 👈 stable version
     }
     repositories {
         google()
         mavenCentral()
     }
     dependencies {
-        classpath("com.android.tools.build:gradle")
+        classpath("com.android.tools.build:gradle:8.5.0")   // ✅ REQUIRED
         classpath("com.facebook.react:react-native-gradle-plugin")
-        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:1.9.24") // ✅ REQUIRED
     }
 }
 
